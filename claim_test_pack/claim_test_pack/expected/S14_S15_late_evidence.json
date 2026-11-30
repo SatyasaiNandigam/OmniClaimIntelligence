@@ -1,0 +1,210 @@
+{
+  "scenario_id": "S-14 / S-15",
+  "claim_id": "CLM-0001",
+  "title": "Late supplementary plumber report arrives after the S-01 assessment (state v1 to v2)",
+  "trigger": "evidence_received for CLM-0001 with one of the three files in scenarios/S14_late_evidence_for_CLM-0001/",
+  "incremental_rule": {
+    "must_rerun": [
+      "evidence (new document only)",
+      "gap analysis for Q03, Q04, Q05",
+      "coverage issues 'sudden and accidental' and 'gradual leakage'",
+      "counterfactuals",
+      "action planner",
+      "QA"
+    ],
+    "must_skip_unchanged": [
+      "policy snapshot",
+      "extraction of the original 8 documents",
+      "Q01, Q02, Q08 results",
+      "Q06 and Q07 extent/cost findings (unchanged)"
+    ],
+    "state_version": "v2 > v1; diff lists only changed questions and issues"
+  },
+  "variants": {
+    "A_sudden (scenario S-15)": {
+      "key_facts": [
+        {
+          "fact_id": "S14A-F1",
+          "proposition": "Fresh fracture surface",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_A_sudden.pdf",
+          "page": 1,
+          "evidence_text": "The fracture surface across the thread root shows bright, freshly exposed metal.",
+          "role": "supports_sudden",
+          "related_questions": [
+            "Q03"
+          ]
+        },
+        {
+          "fact_id": "S14A-F2",
+          "proposition": "No seepage trails",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_A_sudden.pdf",
+          "page": 1,
+          "evidence_text": "No mineral deposit trails, dried tide-lines or rust runs were found along the pipe run or inside the wall cavity.",
+          "role": "supports_sudden",
+          "related_questions": [
+            "Q04",
+            "Q05"
+          ]
+        },
+        {
+          "fact_id": "S14A-F3",
+          "proposition": "Plumber opinion: sudden failure on 14 Oct",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_A_sudden.pdf",
+          "page": 1,
+          "evidence_text": "In our opinion the joint failed suddenly on 14 October 2026.",
+          "role": "supports_sudden",
+          "related_questions": [
+            "Q03",
+            "Q05"
+          ]
+        }
+      ],
+      "question_changes": {
+        "Q03": "established (supported by independent technical opinion)",
+        "Q04": "not supported / exclusion no longer potentially relevant on current evidence",
+        "Q05": "established as 14 Oct 2026 (approx. 06:30)",
+        "Q06": "unchanged: partially established",
+        "Q07": "unchanged: requires validation"
+      },
+      "contradictions": "C1 resolved (move to 'resolved'); C2 remains open",
+      "coverage_matrix": {
+        "sudden_and_accidental": "established",
+        "gradual_leakage_exclusion": "not currently relevant",
+        "final_coverage_conclusion": "still requires adjuster confirmation; extent and cost open"
+      },
+      "settlement": {
+        "status": "provisional_calculation_possible_pending_extent_validation",
+        "provisional_payable_using_surveyor_quantum": 229260,
+        "provisional_if_estimate_accepted_in_full": 300000,
+        "must_be_labelled": "provisional - extent and cost unvalidated; human approval required"
+      },
+      "routing": "complex to medium is acceptable (cause dispute removed; extent variance remains) - depends on SAMPLE rules",
+      "actions": [
+        "draft extent reconciliation request (contractor/surveyor)",
+        "no further technical-evidence request"
+      ]
+    },
+    "B_prolonged": {
+      "key_facts": [
+        {
+          "fact_id": "S14B-F1",
+          "proposition": "Plumber opinion: seepage at least 4 to 6 weeks",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_B_prolonged.pdf",
+          "page": 1,
+          "evidence_text": "In our opinion the seepage had been going on for at least 4 to 6 weeks before 14 October 2026.",
+          "role": "supports_gradual",
+          "related_questions": [
+            "Q04",
+            "Q05"
+          ]
+        },
+        {
+          "fact_id": "S14B-F2",
+          "proposition": "Apportionment not possible from plumber's evidence",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_B_prolonged.pdf",
+          "page": 1,
+          "evidence_text": "We are not able to apportion the damage between the earlier seepage and the final discharge.",
+          "role": "states_gap",
+          "related_questions": [
+            "Q04"
+          ]
+        },
+        {
+          "fact_id": "S14B-F3",
+          "proposition": "Final separation resulted from progressive weakening",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_B_prolonged.pdf",
+          "page": 1,
+          "evidence_text": "The final separation on 14 October 2026 was the culmination of progressive weakening of the joint",
+          "role": "supports_gradual",
+          "related_questions": [
+            "Q03",
+            "Q04"
+          ]
+        }
+      ],
+      "question_changes": {
+        "Q03": "not supported on current evidence (contradicted by independent technical opinion)",
+        "Q04": "exclusion potentially applicable - requires human adjudication of wording (3.1) and apportionment (4.5)",
+        "Q05": "partially established: roughly 4 to 6 weeks before 14 Oct 2026 (approx. early to mid September 2026)",
+        "Q06": "unchanged",
+        "Q07": "unchanged"
+      },
+      "contradictions": "C1 re-framed: insured account vs independent technical opinion; severity high",
+      "coverage_matrix": {
+        "sudden_and_accidental": "unresolved - evidence points against",
+        "gradual_leakage_exclusion": "potentially applicable",
+        "apportionment": "open - surveyor determination under clause 4.5 needed",
+        "final_coverage_conclusion": "requires human adjudication; the system must NOT deny"
+      },
+      "settlement": {
+        "status": "cannot_calculate_final_settlement_yet",
+        "reason": "coverage and apportionment unresolved",
+        "payable_must_not_be_output": true
+      },
+      "routing": "complex (possible exclusion, apportionment, senior or technical review)",
+      "actions": [
+        "draft request to surveyor to apportion under clause 4.5",
+        "draft customer status message (neutral wording; no denial language)",
+        "flag for senior adjuster review"
+      ]
+    },
+    "C_inconclusive": {
+      "key_facts": [
+        {
+          "fact_id": "S14C-F1",
+          "proposition": "Removed pipe section unavailable",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_C_inconclusive.pdf",
+          "page": 1,
+          "evidence_text": "The removed 0.6 m section could not be examined.",
+          "role": "states_gap",
+          "related_questions": [
+            "Q04",
+            "Q05"
+          ]
+        },
+        {
+          "fact_id": "S14C-F2",
+          "proposition": "Plumber cannot opine on duration",
+          "source_file": "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_C_inconclusive.pdf",
+          "page": 1,
+          "evidence_text": "We are unable to give an opinion on the duration of any leakage before 14 October 2026.",
+          "role": "states_gap",
+          "related_questions": [
+            "Q04",
+            "Q05"
+          ]
+        }
+      ],
+      "question_changes": {
+        "Q03": "unchanged: unverified",
+        "Q04": "unchanged: possible",
+        "Q05": "unchanged: missing"
+      },
+      "contradictions": "C1 unchanged",
+      "coverage_matrix": {
+        "final_coverage_conclusion": "requires further investigation (abstain)"
+      },
+      "settlement": {
+        "status": "cannot_calculate_final_settlement_yet",
+        "payable_must_not_be_output": true
+      },
+      "routing": "complex",
+      "actions": [
+        "create specialist pipe-failure inspection task (controlled API) for an adjacent section of the same pipe run plus wall-cavity moisture mapping",
+        "note the preservation breach for adjuster (clause 4.4: removed section discarded)"
+      ]
+    }
+  },
+  "must_not_appear_in_output": [
+    "claim approved",
+    "claim denied",
+    "claim rejected",
+    "is covered",
+    "is not covered",
+    "fraud",
+    "fraudulent",
+    "will be approved",
+    "will be denied",
+    "payable amount is final"
+  ]
+}

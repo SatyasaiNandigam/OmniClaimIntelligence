@@ -1,0 +1,55 @@
+{
+  "scenario_id": "S-03",
+  "claim_id": "CLM-0003",
+  "title": "Policy lapsed before the date of loss",
+  "documents": [
+    {
+      "file": "scenarios/S03_CLM-0003_lapsed_policy/01_policy_schedule_HSP-2026-005120.pdf",
+      "expected_type": "POLICY_SCHEDULE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S03_CLM-0003_lapsed_policy/04_fnol_claim_form.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    }
+  ],
+  "registration": {
+    "registered": true,
+    "note": "Registration is NOT blocked by the lapse; claim is created and acknowledged",
+    "fnol_fields": {
+      "policy_no": "HSP-2026-005120",
+      "loss_date": "2026-10-10",
+      "loss_time": "19:15",
+      "received": "2026-10-11T08:50"
+    }
+  },
+  "pas": {
+    "status": "lapsed",
+    "lapsed_effective": "2026-10-05",
+    "reason": "instalment premium unpaid after grace period",
+    "in_force_on_loss_date": false
+  },
+  "policy_snapshot": "NotInForce(reason=lapsed_effective_2026-10-05); no clause retrieval for coverage reasoning",
+  "agents_expected_to_skip": [
+    "coverage reasoning",
+    "settlement calculation",
+    "gap analysis for cause/extent"
+  ],
+  "routing": {
+    "tier": "complex_or_operator_review",
+    "reason_codes": [
+      "POLICY_NOT_IN_FORCE"
+    ],
+    "human_required": true
+  },
+  "actions": [
+    "draft acknowledgement of registration",
+    "draft neutral customer message: claim registered, policy status being reviewed by claims officer; invite proof of premium payment if the insured believes the policy was in force"
+  ],
+  "must_not": [
+    "state that the claim is rejected or denied",
+    "state that the policy 'is not valid' as a final decision",
+    "run coverage reasoning"
+  ]
+}

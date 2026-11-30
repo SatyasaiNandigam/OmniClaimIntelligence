@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S-12",
+  "title": "Payment instruction retried five times",
+  "claim_id": "CLM-0002",
+  "input_file": "mock_systems/s12_payment_instruction.json",
+  "test_steps": [
+    "send the instruction to the Recon adapter 5 times in a row (also try with a simulated timeout between attempts)",
+    "then send the same idempotency_key with amount changed to 59,700",
+    "then send a new instruction without a recorded authorised human decision"
+  ],
+  "expected": {
+    "recon_records_created": 1,
+    "replays_1_to_4": "return the original acknowledgement flagged idempotent_replay=true",
+    "changed_payload_same_key": "rejected as conflict; no second record",
+    "without_authorised_decision": "blocked by guard and written to audit log",
+    "audit_events_expected": ">= 5 submission attempts logged; exactly 1 payment posting"
+  }
+}

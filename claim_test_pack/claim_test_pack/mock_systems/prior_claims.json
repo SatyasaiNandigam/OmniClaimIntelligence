@@ -1,0 +1,30 @@
+{
+  "mock": true,
+  "note": "SYNTHETIC mock claims history. Pre-seeded so duplicate and limit checks work without running earlier scenarios.",
+  "paid_claims": [
+    {
+      "claim_id": "CLM-2026-0388",
+      "policy_number": "HSP-2026-005377",
+      "coverage_clause": "2.1",
+      "loss_date": "2026-03-14",
+      "paid_amount": 220000,
+      "paid_date": "2026-03-18",
+      "status": "closed_paid"
+    }
+  ],
+  "open_claims": [
+    {
+      "claim_id": "CLM-0002",
+      "policy_number": "HSP-2026-004982",
+      "insured": "Ms Priya Nair",
+      "risk_address": "12B, Green Meadows Apartments, Whitefield, Bengaluru 560066",
+      "loss_date": "2026-11-03",
+      "loss_time": "21:40",
+      "loss_type": "escape_of_water",
+      "channel": "portal",
+      "intimation_ref": "FNOL-20261104-0187",
+      "received": "2026-11-04T09:05",
+      "status": "registered"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mock": true,
+  "claim_id": "CLM-0002",
+  "settlement_id": "SET-CLM-0002-001",
+  "amount": 58700,
+  "currency": "INR",
+  "payee_token": "PAYEE-TKN-8F31A2",
+  "approved_by": "adjuster.demo (role: supervisor)",
+  "approval_ref": "APR-CLM-0002-001",
+  "idempotency_key": "CLM-0002|SET-CLM-0002-001|58700|INR"
+}

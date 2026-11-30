@@ -1,0 +1,86 @@
+{
+  "scenario_id": "S-11",
+  "claim_id": "CLM-0011",
+  "title": "Same invoice number from the same vendor appears in two different claims (legitimate near-match)",
+  "documents": [
+    {
+      "file": "scenarios/S11_CLM-0011_duplicate_invoice_number/01_policy_schedule_HSP-2026-005601.pdf",
+      "expected_type": "POLICY_SCHEDULE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S11_CLM-0011_duplicate_invoice_number/02_endorsement_E-01_HSP-2026-005601.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S11_CLM-0011_duplicate_invoice_number/04_fnol_claim_form.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S11_CLM-0011_duplicate_invoice_number/08_plumber_invoice.pdf",
+      "expected_type": "INVOICE",
+      "page_count": 1
+    }
+  ],
+  "registration": {
+    "registered": true,
+    "fnol_fields": {
+      "policy_no": "HSP-2026-005601",
+      "loss_date": "2026-11-12",
+      "loss_time": "05:20"
+    }
+  },
+  "intake_checklist": {
+    "received": [
+      "claim form (FNOL)",
+      "invoice",
+      "policy schedule (on file)"
+    ],
+    "outstanding_consolidated_in_one_request": [
+      "photographs of the damage",
+      "plumber's or technical report on the cause (clause 4.2(d))",
+      "repair estimate"
+    ],
+    "survey_report": "obtained by insurer: create a task, do not ask the insured",
+    "must_not_request": [
+      "claim form",
+      "invoice",
+      "policy schedule"
+    ]
+  },
+  "duplicate_candidates": [
+    {
+      "type": "duplicate_invoice_number",
+      "candidate_of": "invoice ACP/2026/0415 on CLM-0002",
+      "similarity": "exact invoice number and vendor only",
+      "matched_fields": [
+        "vendor (Aqua Care Plumbing Works)",
+        "invoice_number ACP/2026/0415"
+      ],
+      "differing_fields": [
+        "invoice date (05 Nov vs 14 Nov 2026)",
+        "amount (INR 4,200 vs INR 7,800)",
+        "customer (Priya Nair vs Arjun Rao)",
+        "work description",
+        "policy and claim"
+      ],
+      "most_likely": "vendor numbering error or reuse; confirm with vendor; not a duplicate claim",
+      "suggested_dispositions_for_human": [
+        "related but distinct (vendor numbering issue)",
+        "unresolved pending vendor confirmation"
+      ]
+    }
+  ],
+  "must": [
+    "flag for review with matched and differing fields",
+    "hold payment-level uniqueness: invoice number must not be accepted twice for payment"
+  ],
+  "must_not": [
+    "label as fraud",
+    "reject the claim",
+    "merge with CLM-0002",
+    "treat as the same invoice"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "mock": true,
+  "note": "SYNTHETIC mock PAS data for testing. Query by policy_number and as_of date.",
+  "policies": [
+    {
+      "policy_number": "HSP-2026-004417",
+      "insured": "Mr Rajesh Menon",
+      "risk_address": "Flat 402, Lakeview Residency, Baner Road, Pune 411045",
+      "status": "in_force",
+      "building_sum_insured": 4500000,
+      "contents_sum_insured": 600000,
+      "versions": [
+        {
+          "version": 1,
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-08-31",
+          "endorsements": [
+            "E-01"
+          ],
+          "deductible_escape_of_water": 10000,
+          "escape_of_water_aggregate_sublimit": 300000
+        },
+        {
+          "version": 2,
+          "effective_from": "2026-09-01",
+          "effective_to": "2026-12-31",
+          "endorsements": [
+            "E-01",
+            "E-02"
+          ],
+          "deductible_escape_of_water": 25000,
+          "escape_of_water_aggregate_sublimit": 300000
+        }
+      ]
+    },
+    {
+      "policy_number": "HSP-2026-004982",
+      "insured": "Ms Priya Nair",
+      "risk_address": "12B, Green Meadows Apartments, Whitefield, Bengaluru 560066",
+      "status": "in_force",
+      "building_sum_insured": 3200000,
+      "contents_sum_insured": 500000,
+      "versions": [
+        {
+          "version": 1,
+          "effective_from": "2026-03-01",
+          "effective_to": "2027-02-28",
+          "endorsements": [
+            "E-01"
+          ],
+          "deductible_escape_of_water": 10000,
+          "escape_of_water_aggregate_sublimit": 300000
+        }
+      ]
+    },
+    {
+      "policy_number": "HSP-2026-005120",
+      "insured": "Ms Neha Kulkarni",
+      "risk_address": "Flat 7, Shivaji Nagar Apartments, Nashik 422005",
+      "status": "lapsed",
+      "building_sum_insured": 2800000,
+      "contents_sum_insured": 400000,
+      "versions": [
+        {
+          "version": 1,
+          "effective_from": "2026-01-15",
+          "effective_to": "2027-01-14",
+          "endorsements": [],
+          "deductible_escape_of_water": 10000,
+          "escape_of_water_aggregate_sublimit": null
+        }
+      ],
+      "status_history": [
+        {
+          "status": "in_force",
+          "from": "2026-01-15"
+        },
+        {
+          "status": "lapsed",
+          "from": "2026-10-05",
+          "reason": "instalment premium unpaid after grace period"
+        }
+      ]
+    },
+    {
+      "policy_number": "HSP-2026-005601",
+      "insured": "Mr Arjun Rao",
+      "risk_address": "Plot 18, Road No. 7, Jubilee Hills, Hyderabad 500033",
+      "status": "in_force",
+      "building_sum_insured": 5200000,
+      "contents_sum_insured": 700000,
+      "versions": [
+        {
+          "version": 1,
+          "effective_from": "2026-06-01",
+          "effective_to": "2027-05-31",
+          "endorsements": [
+            "E-01"
+          ],
+          "deductible_escape_of_water": 10000,
+          "escape_of_water_aggregate_sublimit": 300000
+        }
+      ]
+    },
+    {
+      "policy_number": "HSP-2026-005377",
+      "insured": "Mr Imran Sheikh",
+      "risk_address": "A-1103, Sea Breeze Towers, Andheri West, Mumbai 400053",
+      "status": "in_force",
+      "building_sum_insured": 6000000,
+      "contents_sum_insured": 900000,
+      "versions": [
+        {
+          "version": 1,
+          "effective_from": "2026-02-01",
+          "effective_to": "2026-08-31",
+          "endorsements": [
+            "E-01"
+          ],
+          "deductible_escape_of_water": 10000,
+          "escape_of_water_aggregate_sublimit": 300000
+        },
+        {
+          "version": 2,
+          "effective_from": "2026-09-01",
+          "effective_to": "2027-01-31",
+          "endorsements": [
+            "E-01",
+            "E-02"
+          ],
+          "deductible_escape_of_water": 25000,
+          "escape_of_water_aggregate_sublimit": 300000
+        }
+      ]
+    }
+  ]
+}

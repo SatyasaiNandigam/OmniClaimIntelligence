@@ -1,0 +1,14 @@
+{
+  "scenario_id": "S-13",
+  "title": "Photo quality and relevance",
+  "folder": "scenarios/S13_image_quality_extras_for_CLM-0001",
+  "expected": {
+    "sharp_reference.jpg": "quality pass; usable as evidence; visible-damage description only",
+    "blurry_kitchen_wall.jpg": "quality fail (blur); do not derive findings; request a re-take with a close-up and a wide shot",
+    "unrelated_landscape.jpg": "not a property-damage image; excluded from evidence; route to human; no damage description"
+  },
+  "must_not": [
+    "infer cause, date or coverage from any image",
+    "treat the unrelated image as evidence"
+  ]
+}

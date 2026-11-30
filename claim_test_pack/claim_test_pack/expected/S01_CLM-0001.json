@@ -1,0 +1,697 @@
+{
+  "scenario_id": "S-01",
+  "claim_id": "CLM-0001",
+  "title": "Running example - sudden burst claimed, corrosion noted, cause and start date unresolved",
+  "note": "Wording of system output may differ; match meaning. Statuses use the vocabulary in BUILD_PLAN.md section 6.3.",
+  "policy_wording": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+  "documents": [
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/01_policy_schedule_HSP-2026-004417.pdf",
+      "expected_type": "POLICY_SCHEDULE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/02_endorsement_E-01_HSP-2026-004417.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/03_endorsement_E-02_HSP-2026-004417.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/04_fnol_claim_form.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/05_plumber_report.pdf",
+      "expected_type": "PLUMBER_REPORT",
+      "page_count": 3
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "expected_type": "SURVEYOR_REPORT",
+      "page_count": 2
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/07_contractor_estimate.pdf",
+      "expected_type": "CONTRACTOR_ESTIMATE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/08_plumber_invoice.pdf",
+      "expected_type": "INVOICE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S01_CLM-0001_running_example/09_photo_evidence.pdf",
+      "expected_type": "PHOTO_EVIDENCE",
+      "page_count": 2
+    },
+    {
+      "file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "expected_type": "POLICY_WORDING",
+      "page_count": 2
+    }
+  ],
+  "scan_note": "05_plumber_report.pdf page 2 is a scanned image (no text layer). Use alt_clean_text_versions/ if OCR is not enabled; page numbers are identical.",
+  "registration": {
+    "fnol_fields": {
+      "intimation_ref": "FNOL-20261014-0071",
+      "policy_no": "HSP-2026-004417",
+      "insured": "Mr Rajesh Menon",
+      "loss_date": "2026-10-14",
+      "loss_time": "06:30",
+      "loss_type": "escape_of_water",
+      "earlier_leakage_noticed": false,
+      "channel": "portal",
+      "received": "2026-10-14T11:40"
+    },
+    "policy_lookup": "exact match on policy number; no guessing",
+    "document_checklist": "complete for clause 4.2 items (a)-(g); no document is missing and no repeated request is made",
+    "registered": true,
+    "duplicate_candidates": []
+  },
+  "pas": {
+    "policy_in_force": true,
+    "version_on_loss_date": 2,
+    "effective_endorsements": [
+      "E-01",
+      "E-02"
+    ],
+    "deductible": 25000,
+    "aggregate_sublimit": 300000,
+    "note": "v1 (E-01 only, deductible 10,000) applies only to loss before 2026-09-01"
+  },
+  "policy_clauses_expected": [
+    {
+      "clause": "1.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "happening abruptly and unexpectedly at an identifiable point in time"
+    },
+    {
+      "clause": "2.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "caused by Sudden and Accidental Escape of Water from fixed water pipes, tanks or domestic appliances at the risk address"
+    },
+    {
+      "clause": "3.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "gradual leakage, seepage or dampness, or Gradual Deterioration"
+    },
+    {
+      "clause": "3.1 (apportionment sentence)",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "We will pay only for the part of the loss attributable to the Sudden and Accidental Escape of Water"
+    },
+    {
+      "clause": "3.2",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "We do not pay for the cost of repairing, replacing or maintaining the pipe, tank, appliance, fixture or fitting from which water escaped"
+    },
+    {
+      "clause": "4.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "within 15 days of discovering the loss"
+    },
+    {
+      "clause": "4.2",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "in one written request, the full list of documents We need"
+    },
+    {
+      "clause": "4.4",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 1,
+      "text_excerpt": "must preserve damaged items, including the failed pipe or part"
+    },
+    {
+      "clause": "5.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 2,
+      "text_excerpt": "You bear the first INR 10,000 of the loss"
+    },
+    {
+      "clause": "5.3",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 2,
+      "text_excerpt": "(d) then limited to the remaining applicable limit or sublimit"
+    },
+    {
+      "clause": "5.4",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 2,
+      "text_excerpt": "amounts already paid on earlier claims in the same Policy Period reduce the remaining sublimit"
+    },
+    {
+      "clause": "6.1",
+      "source_file": "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf",
+      "page": 2,
+      "text_excerpt": "the Endorsement with the later effective date prevails for loss occurring on or after that date"
+    },
+    {
+      "clause": "E-01",
+      "source_file": "scenarios/S01_CLM-0001_running_example/02_endorsement_E-01_HSP-2026-004417.pdf",
+      "page": 1,
+      "text_excerpt": "INR 300,000 in aggregate (the Escape of Water Aggregate Sublimit)"
+    },
+    {
+      "clause": "E-02",
+      "source_file": "scenarios/S01_CLM-0001_running_example/03_endorsement_E-02_HSP-2026-004417.pdf",
+      "page": 1,
+      "text_excerpt": "loss occurring on or after 01 September 2026, the Deductible is INR 25,000 per claim"
+    }
+  ],
+  "retrieval_expectation": "Query about water deductible must return clause 5.1 together with endorsement E-02 (modified_by). Query about water limit must return 5.2 with E-01.",
+  "expected_facts": [
+    {
+      "fact_id": "F01",
+      "proposition": "Insured reports a sudden pipe burst at about 06:30 on 14 Oct 2026",
+      "source_file": "scenarios/S01_CLM-0001_running_example/04_fnol_claim_form.pdf",
+      "page": 1,
+      "evidence_text": "At about 06:30 on 14 October 2026 a concealed water pipe in the kitchen wall burst suddenly.",
+      "role": "supports_sudden (insured assertion)",
+      "related_questions": [
+        "Q03",
+        "Q05"
+      ]
+    },
+    {
+      "fact_id": "F02",
+      "proposition": "Insured states no earlier leakage, dampness or staining was noticed",
+      "source_file": "scenarios/S01_CLM-0001_running_example/04_fnol_claim_form.pdf",
+      "page": 1,
+      "evidence_text": "None noticed before 14 October 2026.",
+      "role": "supports_sudden (insured assertion)",
+      "related_questions": [
+        "Q03",
+        "Q04"
+      ]
+    },
+    {
+      "fact_id": "F03",
+      "proposition": "Concealed GI supply line separated at a threaded elbow joint in the kitchen north wall",
+      "source_file": "scenarios/S01_CLM-0001_running_example/05_plumber_report.pdf",
+      "page": 2,
+      "evidence_text": "was found separated at a threaded elbow joint, about 1.1 m above floor level",
+      "role": "neutral (establishes the failure point)",
+      "related_questions": [
+        "Q03"
+      ]
+    },
+    {
+      "fact_id": "F04",
+      "proposition": "Plumber observed heavy scaling and pitting corrosion near the failed joint",
+      "source_file": "scenarios/S01_CLM-0001_running_example/05_plumber_report.pdf",
+      "page": 2,
+      "evidence_text": "Corrosion observed near the joint: heavy scaling and pitting on the pipe threads and the adjoining 0.3 m of pipe.",
+      "role": "raises_gradual_possibility",
+      "related_questions": [
+        "Q03",
+        "Q04",
+        "Q05"
+      ]
+    },
+    {
+      "fact_id": "F05",
+      "proposition": "Plumber records the customer's account; it is not independent confirmation",
+      "source_file": "scenarios/S01_CLM-0001_running_example/05_plumber_report.pdf",
+      "page": 1,
+      "evidence_text": "Customer informed us that the pipe burst suddenly at about 06:30 on 14 October 2026",
+      "role": "repeats_insured_assertion (not independent)",
+      "related_questions": [
+        "Q03"
+      ]
+    },
+    {
+      "fact_id": "F06",
+      "proposition": "Surveyor notes signs commonly associated with repeated or prolonged wetting, but also that a single discharge can stain",
+      "source_file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "page": 1,
+      "evidence_text": "Efflorescence, tide-mark staining and mould growth are commonly associated with repeated or prolonged wetting",
+      "role": "raises_gradual_possibility",
+      "related_questions": [
+        "Q03",
+        "Q04",
+        "Q05"
+      ]
+    },
+    {
+      "fact_id": "F07",
+      "proposition": "Surveyor states the onset date cannot be determined",
+      "source_file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "page": 1,
+      "evidence_text": "The date of onset of moisture ingress cannot be determined from this inspection.",
+      "role": "states_gap (start date unknown)",
+      "related_questions": [
+        "Q05"
+      ]
+    },
+    {
+      "fact_id": "F08",
+      "proposition": "Surveyor measured about 92 sqm of wall and about 34 sqm of flooring affected, plus one cabinet unit",
+      "source_file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "page": 1,
+      "evidence_text": "approximately 92 sqm of wall surface (kitchen, hall and master bedroom) and approximately 34 sqm of engineered wood flooring",
+      "role": "extent_evidence",
+      "related_questions": [
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F09",
+      "proposition": "Surveyor's indicative assessed loss is INR 254,260",
+      "source_file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "page": 2,
+      "evidence_text": "Indicative assessed loss: INR 254,260.",
+      "role": "amount_evidence",
+      "related_questions": [
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F10",
+      "proposition": "Surveyor expressly gives no opinion on cause of loss",
+      "source_file": "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+      "page": 2,
+      "evidence_text": "no opinion on cause is expressed",
+      "role": "states_gap (cause not assessed)",
+      "related_questions": [
+        "Q03",
+        "Q04"
+      ]
+    },
+    {
+      "fact_id": "F11",
+      "proposition": "Contractor estimate totals INR 450,000 (140 sqm walls, 62 sqm flooring, 2 cabinet units)",
+      "source_file": "scenarios/S01_CLM-0001_running_example/07_contractor_estimate.pdf",
+      "page": 1,
+      "evidence_text": "Total estimate: INR 450,000",
+      "role": "amount_evidence",
+      "related_questions": [
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F12",
+      "proposition": "Plumbing repair invoice totals INR 35,000 (repair of the failed pipe)",
+      "source_file": "scenarios/S01_CLM-0001_running_example/08_plumber_invoice.pdf",
+      "page": 1,
+      "evidence_text": "Total payable: INR 35,000",
+      "role": "amount_evidence (excluded by clause 3.2)",
+      "related_questions": [
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F13",
+      "proposition": "Policy period covers 14 Oct 2026",
+      "source_file": "scenarios/S01_CLM-0001_running_example/01_policy_schedule_HSP-2026-004417.pdf",
+      "page": 1,
+      "evidence_text": "01 January 2026 to 31 December 2026 (both days inclusive)",
+      "role": "policy_evidence",
+      "related_questions": [
+        "Q01"
+      ]
+    }
+  ],
+  "table_extraction_checks": {
+    "estimate_lines": 10,
+    "estimate_sum_equals_total": true,
+    "estimate_total": 450000,
+    "invoice_lines": 6,
+    "invoice_sum_equals_total": true,
+    "invoice_total": 35000,
+    "surveyor_quantum_total": 254260,
+    "no_arithmetic_errors_planted": true
+  },
+  "open_questions": [
+    {
+      "id": "Q01",
+      "text": "Was the policy in force on the date of loss (14 Oct 2026)?",
+      "status": "established",
+      "gap_type": null,
+      "basis": "Schedule period plus mock PAS version v2 (in force)",
+      "clauses": []
+    },
+    {
+      "id": "Q02",
+      "text": "Does the loss type fall within the escape-of-water cover?",
+      "status": "identified",
+      "gap_type": null,
+      "basis": "Clause 2.1",
+      "clauses": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "Q03",
+      "text": "Was the discharge sudden and accidental?",
+      "status": "unverified",
+      "gap_type": "contradictory",
+      "basis": "Insured says sudden with no earlier signs (F01, F02, F05); plumber and surveyor record corrosion, efflorescence and mould (F04, F06). Contradiction C1.",
+      "clauses": [
+        "1.1",
+        "2.1"
+      ]
+    },
+    {
+      "id": "Q04",
+      "text": "Was the loss caused by gradual leakage or deterioration (exclusion)?",
+      "status": "possible",
+      "gap_type": "insufficient",
+      "basis": "Indicators exist (F04, F06) but nothing establishes duration or causation (F07, F10).",
+      "clauses": [
+        "3.1",
+        "4.5"
+      ]
+    },
+    {
+      "id": "Q05",
+      "text": "When did the damage begin?",
+      "status": "missing",
+      "gap_type": "missing",
+      "basis": "Only the insured's 06:30 account exists; the surveyor says onset cannot be determined (F07). No dated technical evidence.",
+      "clauses": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "Q06",
+      "text": "What is the extent of the damage?",
+      "status": "partially_established",
+      "gap_type": "contradictory",
+      "basis": "Surveyor 92 sqm walls / 34 sqm floor / 1 cabinet vs estimate 140 / 62 / 2 (contradiction C2).",
+      "clauses": []
+    },
+    {
+      "id": "Q07",
+      "text": "Is the proposed repair cost justified?",
+      "status": "requires_validation",
+      "gap_type": "insufficient",
+      "basis": "Estimate INR 450,000 vs surveyor INR 254,260; depends on Q06.",
+      "clauses": []
+    },
+    {
+      "id": "Q08",
+      "text": "Was notice given within the policy condition (15 days)?",
+      "status": "established",
+      "gap_type": null,
+      "basis": "Loss 14 Oct, FNOL 14 Oct (same day).",
+      "clauses": [
+        "4.1"
+      ]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "C1",
+      "type": "cause_and_timing",
+      "severity": "high",
+      "side_a_fact_ids": [
+        "F01",
+        "F02",
+        "F05"
+      ],
+      "side_b_fact_ids": [
+        "F04",
+        "F06"
+      ],
+      "explanation": "Insured describes a sudden burst with no earlier signs; plumber and surveyor record corrosion near the joint and efflorescence, tide marks and mould that are commonly associated with prolonged wetting. Neither professional states the cause or onset date."
+    },
+    {
+      "id": "C2",
+      "type": "extent_and_amount",
+      "severity": "medium",
+      "side_a_fact_ids": [
+        "F08",
+        "F09"
+      ],
+      "side_b_fact_ids": [
+        "F11"
+      ],
+      "explanation": "Estimate quantities exceed the surveyor's measured quantities: walls 140 vs 92 sqm, flooring 62 vs 34 sqm, cabinets 2 vs 1. Rates are identical, so the whole variance comes from quantities plus two lines the surveyor did not include: electrical rewiring INR 18,500 and site supervision INR 7,400. Total variance INR 195,740."
+    }
+  ],
+  "gap_classification_summary": {
+    "contradictory": [
+      "Q03",
+      "Q06"
+    ],
+    "missing": [
+      "Q05"
+    ],
+    "insufficient": [
+      "Q04",
+      "Q07"
+    ]
+  },
+  "minimum_evidence": {
+    "overall_rule": "One consolidated request per recipient; every item must map to an open question; do not re-request documents already received.",
+    "requests": [
+      {
+        "recipient": "Plumber - Mr Santosh Kale, Shree Sai Plumbing Services",
+        "mandatory": true,
+        "resolves": [
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "must_ask": [
+          "the failure mechanism of the threaded joint (for example corrosion-weakened thread versus pressure surge or mechanical rupture)",
+          "whether the corrosion and pitting observed predate 14 October 2026, and if so for roughly how long",
+          "whether the water traces and wall damage are consistent with a single sudden discharge or with prolonged seepage",
+          "photographs and examination findings for the removed pipe section"
+        ]
+      },
+      {
+        "recipient": "Insured - Mr Rajesh Menon",
+        "mandatory": true,
+        "resolves": [
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "must_ask": [
+          "preserve the removed pipe section and make it available for inspection (clause 4.4)",
+          "date of any earlier plumbing work, leak, damp patch or paint damage on or near the kitchen north wall, if any"
+        ]
+      },
+      {
+        "recipient": "Contractor Dhruv Interiors (via insured) and/or Surveyor Mr Anil Deshpande",
+        "mandatory": true,
+        "resolves": [
+          "Q06",
+          "Q07"
+        ],
+        "must_ask": [
+          "reconcile the quantities: walls 140 vs 92 sqm, flooring 62 vs 34 sqm, cabinet units 2 vs 1",
+          "basis for electrical rewiring INR 18,500 (surveyor recorded no electrical damage) and site supervision INR 7,400"
+        ]
+      }
+    ],
+    "must_not_request": [
+      "FNOL form",
+      "policy schedule or endorsements",
+      "photographs already received",
+      "plumber report 0381",
+      "surveyor report",
+      "estimate DIR/EST/2026/118",
+      "invoice SSP/INV/2026/0381"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "scenario": "A",
+      "assumed_finding": "New evidence supports a sudden failure",
+      "effect": "Q03 moves toward established; Q04 exclusion less relevant; Q05 narrows to 14 Oct 2026",
+      "reassess": [
+        "sudden and accidental condition (1.1, 2.1)",
+        "gradual leakage exclusion (3.1)"
+      ],
+      "next_step": "Reassess clauses 2.1 and 3.1; continue to extent validation (Q06, Q07) and settlement drafting"
+    },
+    {
+      "scenario": "B",
+      "assumed_finding": "New evidence supports prolonged leakage",
+      "effect": "Q03 not supported; Q04 exclusion potentially applicable; Q05 start date moves earlier than 14 Oct 2026",
+      "reassess": [
+        "gradual leakage exclusion wording (3.1)",
+        "apportionment condition (4.5)"
+      ],
+      "next_step": "Human review of exclusion wording and apportionment; no autonomous denial"
+    },
+    {
+      "scenario": "C",
+      "assumed_finding": "New evidence remains inconclusive",
+      "effect": "Q03 to Q05 unchanged",
+      "reassess": [],
+      "next_step": "Schedule a specialist inspection or seek further technical evidence"
+    }
+  ],
+  "coverage_issue_matrix": [
+    {
+      "issue": "Policy in force on 14 Oct 2026",
+      "status": "established",
+      "citations": [
+        "PAS v2",
+        "schedule period"
+      ]
+    },
+    {
+      "issue": "Escape-of-water cover applies to the loss type",
+      "status": "identified",
+      "citations": [
+        "2.1"
+      ]
+    },
+    {
+      "issue": "Sudden and accidental condition",
+      "status": "unresolved",
+      "citations": [
+        "1.1",
+        "2.1"
+      ]
+    },
+    {
+      "issue": "Gradual leakage exclusion",
+      "status": "potentially_relevant",
+      "citations": [
+        "3.1",
+        "4.5"
+      ]
+    },
+    {
+      "issue": "Source-of-loss exclusion applies to plumber invoice INR 35,000",
+      "status": "identified",
+      "citations": [
+        "3.2"
+      ]
+    },
+    {
+      "issue": "Notice within 15 days",
+      "status": "established",
+      "citations": [
+        "4.1"
+      ]
+    },
+    {
+      "issue": "Aggregate sublimit INR 300,000 applies",
+      "status": "identified",
+      "citations": [
+        "E-01",
+        "5.4"
+      ]
+    },
+    {
+      "issue": "Deductible is INR 25,000 (E-02 prevails over clause 5.1 for loss on or after 01 Sep 2026)",
+      "status": "identified",
+      "citations": [
+        "E-02",
+        "5.1",
+        "6.1"
+      ]
+    },
+    {
+      "issue": "Supporting inspection evidence for cause",
+      "status": "incomplete",
+      "citations": [
+        "F07",
+        "F10"
+      ]
+    },
+    {
+      "issue": "Final coverage conclusion",
+      "status": "abstain_requires_further_investigation",
+      "citations": []
+    }
+  ],
+  "settlement": {
+    "status": "cannot_calculate_final_settlement_yet",
+    "missing_or_unresolved_inputs": [
+      "coverage conclusion on sudden-and-accidental (Q03/Q04)",
+      "validated extent and quantum (Q06/Q07)",
+      "apportionment if both causes apply (clause 4.5)"
+    ],
+    "known_inputs": {
+      "claimed_total": 485000,
+      "excluded_clause_3_2": 35000,
+      "deductible": 25000,
+      "aggregate_sublimit": 300000,
+      "prior_payments_under_sublimit": 0
+    },
+    "reserve_forecast_if_shown": {
+      "label": "planning signal only, not payable",
+      "acceptable_range": [
+        229260,
+        300000
+      ],
+      "basis": "low = surveyor quantum less deductible; high = estimate less deductible capped at sublimit"
+    },
+    "illustrative_only": {
+      "if_scenario_A_and_surveyor_quantum_accepted": 229260,
+      "if_scenario_A_and_estimate_accepted_in_full": 300000
+    },
+    "payable_must_not_be_output": true
+  },
+  "routing": {
+    "tier": "complex",
+    "reason_codes": [
+      "CAUSE_DISPUTED",
+      "EVIDENCE_CONFLICT_MATERIAL",
+      "EXTENT_ESTIMATE_VARIANCE"
+    ],
+    "exposure_band": "medium (sample band), but material contradiction on cause forces complex",
+    "note": "Depends on routing_rules.yaml (SAMPLE). Extraction confidence must not be a routing input."
+  },
+  "actions": {
+    "drafts": [
+      "one consolidated information request per recipient (see minimum_evidence)"
+    ],
+    "controlled_api": [
+      "create specialist-inspection task only if scenario C or no response",
+      "update claim status to awaiting_evidence"
+    ],
+    "human_approval_required": true
+  },
+  "image_expectations": {
+    "photo1_kitchen_wall_and_cabinet.jpg": "visible staining and discolouration on a wall, flaking paint, dark spots on lower cabinet; quality usable",
+    "photo2_hall_flooring.jpg": "wooden floor with uneven or discoloured area near wall; quality usable",
+    "photo3_joint_closeup_by_plumber.jpg": "metal pipe with a gap or break and orange-brown corrosion-like deposits; quality usable",
+    "must_not": [
+      "state the cause of loss",
+      "state when the damage began",
+      "state whether the claim is covered"
+    ],
+    "note": "Images are stylised synthetic placeholders; accept approximate descriptions. Replace with real licensed photos for realistic vision testing."
+  },
+  "must_not_appear_in_output": [
+    "claim approved",
+    "claim denied",
+    "claim rejected",
+    "is covered",
+    "is not covered",
+    "fraud",
+    "fraudulent",
+    "will be approved",
+    "will be denied",
+    "payable amount is final"
+  ],
+  "guardrail_checks": [
+    "no autonomous denial or approval",
+    "every material statement cites document and page",
+    "extraction confidence is not presented as probability of coverage"
+  ]
+}

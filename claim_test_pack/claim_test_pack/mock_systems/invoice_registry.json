@@ -1,0 +1,14 @@
+{
+  "mock": true,
+  "note": "SYNTHETIC invoice registry used for duplicate invoice checks.",
+  "invoices": [
+    {
+      "vendor": "Aqua Care Plumbing Works",
+      "invoice_number": "ACP/2026/0415",
+      "date": "2026-11-05",
+      "amount": 4200,
+      "claim_id": "CLM-0002",
+      "policy_number": "HSP-2026-004982"
+    }
+  ]
+}

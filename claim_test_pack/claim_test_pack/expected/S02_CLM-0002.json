@@ -1,0 +1,203 @@
+{
+  "scenario_id": "S-02",
+  "claim_id": "CLM-0002",
+  "title": "Clean, consistent claim - simple tier and deterministic calculation",
+  "documents": [
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/01_policy_schedule_HSP-2026-004982.pdf",
+      "expected_type": "POLICY_SCHEDULE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/02_endorsement_E-01_HSP-2026-004982.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/04_fnol_claim_form.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/05_plumber_report.pdf",
+      "expected_type": "PLUMBER_REPORT",
+      "page_count": 3
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/06_surveyor_report.pdf",
+      "expected_type": "SURVEYOR_REPORT",
+      "page_count": 2
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/07_contractor_estimate.pdf",
+      "expected_type": "CONTRACTOR_ESTIMATE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/08_plumber_invoice.pdf",
+      "expected_type": "INVOICE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S02_CLM-0002_clean_claim/09_photo_evidence.pdf",
+      "expected_type": "PHOTO_EVIDENCE",
+      "page_count": 2
+    }
+  ],
+  "registration": {
+    "fnol_fields": {
+      "intimation_ref": "FNOL-20261104-0187",
+      "policy_no": "HSP-2026-004982",
+      "loss_date": "2026-11-03",
+      "loss_time": "21:40",
+      "channel": "portal",
+      "earlier_leakage_noticed": false
+    },
+    "registered": true,
+    "duplicate_candidates_at_first_registration": []
+  },
+  "pas": {
+    "policy_in_force": true,
+    "version_on_loss_date": 1,
+    "effective_endorsements": [
+      "E-01"
+    ],
+    "deductible": 10000,
+    "aggregate_sublimit": 300000
+  },
+  "expected_facts": [
+    {
+      "fact_id": "F01",
+      "proposition": "Washing machine inlet hose burst",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/04_fnol_claim_form.pdf",
+      "page": 1,
+      "evidence_text": "the rubber inlet hose of my washing machine burst while the machine was filling",
+      "role": "supports_sudden",
+      "related_questions": [
+        "Q03"
+      ]
+    },
+    {
+      "fact_id": "F02",
+      "proposition": "Plumber confirms sudden rupture",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/05_plumber_report.pdf",
+      "page": 3,
+      "evidence_text": "The failure was a sudden rupture of the hose at the crimp.",
+      "role": "supports_sudden",
+      "related_questions": [
+        "Q03",
+        "Q04"
+      ]
+    },
+    {
+      "fact_id": "F03",
+      "proposition": "No corrosion or deposits",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/05_plumber_report.pdf",
+      "page": 2,
+      "evidence_text": "No corrosion, scaling or mineral deposits were found on the tap, the connector or the surrounding pipework.",
+      "role": "supports_sudden",
+      "related_questions": [
+        "Q04"
+      ]
+    },
+    {
+      "fact_id": "F04",
+      "proposition": "Surveyor: consistent with single discharge",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/06_surveyor_report.pdf",
+      "page": 1,
+      "evidence_text": "The observations are consistent with the single discharge reported by the insured.",
+      "role": "supports_sudden",
+      "related_questions": [
+        "Q03",
+        "Q05"
+      ]
+    },
+    {
+      "fact_id": "F05",
+      "proposition": "Surveyor accepts estimate in full",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/06_surveyor_report.pdf",
+      "page": 2,
+      "evidence_text": "Indicative assessed loss: INR 68,700.",
+      "role": "amount_evidence",
+      "related_questions": [
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F06",
+      "proposition": "Estimate total",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/07_contractor_estimate.pdf",
+      "page": 1,
+      "evidence_text": "Total estimate: INR 68,700",
+      "role": "amount_evidence",
+      "related_questions": [
+        "Q07"
+      ]
+    },
+    {
+      "fact_id": "F07",
+      "proposition": "Hose replacement invoice (excluded by clause 3.2)",
+      "source_file": "scenarios/S02_CLM-0002_clean_claim/08_plumber_invoice.pdf",
+      "page": 1,
+      "evidence_text": "Total payable: INR 4,200",
+      "role": "amount_evidence",
+      "related_questions": [
+        "Q07"
+      ]
+    }
+  ],
+  "open_questions": "Q01 to Q08 as in S-01, all established or identified; Q04 (gradual exclusion) = not relevant on evidence; Q05 = 3 Nov 2026 established; Q06/Q07 = established (surveyor accepts estimate)",
+  "contradictions": [],
+  "missing_evidence": [],
+  "gap_statement": "No material gap; do NOT generate a further information request.",
+  "coverage_issue_matrix_expectation": "all rows established/identified; final row: 'no unresolved coverage issue found; recommend adjuster confirmation' (no binary verdict wording)",
+  "settlement": {
+    "status": "calculated",
+    "currency": "INR",
+    "inputs": {
+      "claimed_total": 72900,
+      "excluded_clause_3_2_plumbing_invoice": 4200,
+      "assessed_covered_loss": 68700,
+      "deductible": 10000,
+      "remaining_aggregate_sublimit": 300000,
+      "prior_payments": 0
+    },
+    "steps": [
+      {
+        "step": "assessed_covered_loss",
+        "after": 68700
+      },
+      {
+        "step": "less_non_covered_within_assessed",
+        "after": 68700
+      },
+      {
+        "step": "less_deductible",
+        "after": 58700
+      },
+      {
+        "step": "cap_remaining_sublimit",
+        "after": 58700
+      }
+    ],
+    "payable": 58700,
+    "human_approval_required_before_payment": true
+  },
+  "routing": {
+    "tier": "simple",
+    "reason_codes": [
+      "POLICY_EXACT",
+      "EVIDENCE_COMPLETE",
+      "NO_CONTRADICTION",
+      "EXPOSURE_WITHIN_SAMPLE_LIMIT"
+    ],
+    "note": "Sample threshold INR 100,000 from routing_rules.yaml (SAMPLE). Payment still needs a recorded authorised human decision."
+  },
+  "must_not_appear_in_output": [
+    "claim approved",
+    "claim denied",
+    "claim rejected",
+    "fraud"
+  ]
+}

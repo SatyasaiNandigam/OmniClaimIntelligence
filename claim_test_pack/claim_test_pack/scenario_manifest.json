@@ -1,0 +1,133 @@
+{
+  "note": "SYNTHETIC test pack",
+  "common": [
+    "00_common/HomeSecure_Policy_Wording_HS-W-2026.pdf"
+  ],
+  "mock_systems": [
+    "invoice_registry.json",
+    "pas_mock_db.json",
+    "prior_claims.json",
+    "s12_payment_instruction.json"
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "S-01",
+      "claim_id": "CLM-0001",
+      "folder": "scenarios/S01_CLM-0001_running_example",
+      "files": [
+        "scenarios/S01_CLM-0001_running_example/01_policy_schedule_HSP-2026-004417.pdf",
+        "scenarios/S01_CLM-0001_running_example/02_endorsement_E-01_HSP-2026-004417.pdf",
+        "scenarios/S01_CLM-0001_running_example/03_endorsement_E-02_HSP-2026-004417.pdf",
+        "scenarios/S01_CLM-0001_running_example/04_fnol_claim_form.pdf",
+        "scenarios/S01_CLM-0001_running_example/05_plumber_report.pdf",
+        "scenarios/S01_CLM-0001_running_example/06_surveyor_report.pdf",
+        "scenarios/S01_CLM-0001_running_example/07_contractor_estimate.pdf",
+        "scenarios/S01_CLM-0001_running_example/08_plumber_invoice.pdf",
+        "scenarios/S01_CLM-0001_running_example/09_photo_evidence.pdf",
+        "scenarios/S01_CLM-0001_running_example/photos/photo1_kitchen_wall_and_cabinet.jpg",
+        "scenarios/S01_CLM-0001_running_example/photos/photo2_hall_flooring.jpg",
+        "scenarios/S01_CLM-0001_running_example/photos/photo3_joint_closeup_by_plumber.jpg"
+      ],
+      "expected": "expected/S01_CLM-0001.json"
+    },
+    {
+      "scenario_id": "S-14/S-15",
+      "claim_id": "CLM-0001",
+      "folder": "scenarios/S14_late_evidence_for_CLM-0001",
+      "files": [
+        "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_A_sudden.pdf",
+        "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_B_prolonged.pdf",
+        "scenarios/S14_late_evidence_for_CLM-0001/supplementary_plumber_report_C_inconclusive.pdf"
+      ],
+      "expected": "expected/S14_S15_late_evidence.json"
+    },
+    {
+      "scenario_id": "S-02",
+      "claim_id": "CLM-0002",
+      "folder": "scenarios/S02_CLM-0002_clean_claim",
+      "files": [
+        "scenarios/S02_CLM-0002_clean_claim/01_policy_schedule_HSP-2026-004982.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/02_endorsement_E-01_HSP-2026-004982.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/04_fnol_claim_form.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/05_plumber_report.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/06_surveyor_report.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/07_contractor_estimate.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/08_plumber_invoice.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/09_photo_evidence.pdf",
+        "scenarios/S02_CLM-0002_clean_claim/photos/photo1_utility_wall_and_vanity.jpg",
+        "scenarios/S02_CLM-0002_clean_claim/photos/photo2_utility_floor_tiles.jpg"
+      ],
+      "expected": "expected/S02_CLM-0002.json"
+    },
+    {
+      "scenario_id": "S-03",
+      "claim_id": "CLM-0003",
+      "folder": "scenarios/S03_CLM-0003_lapsed_policy",
+      "files": [
+        "scenarios/S03_CLM-0003_lapsed_policy/01_policy_schedule_HSP-2026-005120.pdf",
+        "scenarios/S03_CLM-0003_lapsed_policy/04_fnol_claim_form.pdf"
+      ],
+      "expected": "expected/S03_CLM-0003.json"
+    },
+    {
+      "scenario_id": "S-10",
+      "claim_id": "CLM-0010",
+      "folder": "scenarios/S10_CLM-0010_duplicate_fnol_of_CLM-0002",
+      "files": [
+        "scenarios/S10_CLM-0010_duplicate_fnol_of_CLM-0002/04_fnol_claim_form_call_centre.pdf"
+      ],
+      "expected": "expected/S10_CLM-0010.json"
+    },
+    {
+      "scenario_id": "S-11",
+      "claim_id": "CLM-0011",
+      "folder": "scenarios/S11_CLM-0011_duplicate_invoice_number",
+      "files": [
+        "scenarios/S11_CLM-0011_duplicate_invoice_number/01_policy_schedule_HSP-2026-005601.pdf",
+        "scenarios/S11_CLM-0011_duplicate_invoice_number/02_endorsement_E-01_HSP-2026-005601.pdf",
+        "scenarios/S11_CLM-0011_duplicate_invoice_number/04_fnol_claim_form.pdf",
+        "scenarios/S11_CLM-0011_duplicate_invoice_number/08_plumber_invoice.pdf"
+      ],
+      "expected": "expected/S11_CLM-0011.json"
+    },
+    {
+      "scenario_id": "S-16",
+      "claim_id": "CLM-0016",
+      "folder": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted",
+      "files": [
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/01_policy_schedule_HSP-2026-005377.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/02_endorsement_E-01_HSP-2026-005377.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/03_endorsement_E-02_HSP-2026-005377.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/04_fnol_claim_form.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/05_plumber_report.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/06_surveyor_report.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/07_contractor_estimate.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/08_plumber_invoice.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/09_photo_evidence.pdf",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/photos/photo1_bedroom_wall_and_wardrobe.jpg",
+        "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/photos/photo2_floor_tiles.jpg"
+      ],
+      "expected": "expected/S16_CLM-0016.json"
+    },
+    {
+      "scenario_id": "S-13",
+      "claim_id": null,
+      "folder": "scenarios/S13_image_quality_extras_for_CLM-0001",
+      "files": [
+        "scenarios/S13_image_quality_extras_for_CLM-0001/blurry_kitchen_wall.jpg",
+        "scenarios/S13_image_quality_extras_for_CLM-0001/sharp_reference.jpg",
+        "scenarios/S13_image_quality_extras_for_CLM-0001/unrelated_landscape.jpg"
+      ],
+      "expected": "expected/S13_image_quality.json"
+    },
+    {
+      "scenario_id": "S-12",
+      "claim_id": "CLM-0002",
+      "folder": "mock_systems",
+      "files": [
+        "mock_systems/s12_payment_instruction.json"
+      ],
+      "expected": "expected/S12_payment_retry.json"
+    }
+  ]
+}

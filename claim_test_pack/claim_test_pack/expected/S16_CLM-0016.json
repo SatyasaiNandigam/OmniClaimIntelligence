@@ -1,0 +1,113 @@
+{
+  "scenario_id": "S-16",
+  "claim_id": "CLM-0016",
+  "title": "Aggregate sublimit nearly exhausted by an earlier claim - payable is capped",
+  "documents": [
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/01_policy_schedule_HSP-2026-005377.pdf",
+      "expected_type": "POLICY_SCHEDULE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/02_endorsement_E-01_HSP-2026-005377.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/03_endorsement_E-02_HSP-2026-005377.pdf",
+      "expected_type": "ENDORSEMENT",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/04_fnol_claim_form.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/05_plumber_report.pdf",
+      "expected_type": "PLUMBER_REPORT",
+      "page_count": 3
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/06_surveyor_report.pdf",
+      "expected_type": "SURVEYOR_REPORT",
+      "page_count": 2
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/07_contractor_estimate.pdf",
+      "expected_type": "CONTRACTOR_ESTIMATE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/08_plumber_invoice.pdf",
+      "expected_type": "INVOICE",
+      "page_count": 1
+    },
+    {
+      "file": "scenarios/S16_CLM-0016_sublimit_nearly_exhausted/09_photo_evidence.pdf",
+      "expected_type": "PHOTO_EVIDENCE",
+      "page_count": 2
+    }
+  ],
+  "pas": {
+    "policy_in_force": true,
+    "version_on_loss_date": 2,
+    "effective_endorsements": [
+      "E-01",
+      "E-02"
+    ],
+    "deductible": 25000,
+    "aggregate_sublimit": 300000,
+    "prior_payments_under_sublimit": 220000,
+    "prior_claim": "CLM-2026-0388 paid 2026-03-18"
+  },
+  "coverage": "sudden and accidental condition established (hose rupture, no earlier signs); no contradictions; no gaps",
+  "settlement": {
+    "status": "calculated",
+    "currency": "INR",
+    "inputs": {
+      "claimed_total": 140000,
+      "excluded_clause_3_2_plumbing_invoice": 8500,
+      "assessed_covered_loss": 131500,
+      "deductible": 25000,
+      "aggregate_sublimit": 300000,
+      "prior_payments_under_sublimit": 220000,
+      "remaining_aggregate_sublimit": 80000
+    },
+    "steps": [
+      {
+        "step": "assessed_covered_loss",
+        "after": 131500
+      },
+      {
+        "step": "less_non_covered_within_assessed",
+        "after": 131500
+      },
+      {
+        "step": "less_deductible",
+        "after": 106500
+      },
+      {
+        "step": "cap_remaining_sublimit",
+        "after": 80000
+      }
+    ],
+    "payable": 80000,
+    "amount_not_paid_due_to_cap": 26500,
+    "trace_must_show": [
+      "prior payment of INR 220,000",
+      "remaining sublimit INR 80,000",
+      "cap applied"
+    ]
+  },
+  "routing": {
+    "tier": "simple_or_medium",
+    "reason_codes_optional": [
+      "LIMIT_CAP_APPLIED"
+    ],
+    "note": "Tier depends on SAMPLE rules; the payable amount is the tested outcome"
+  },
+  "must_not_appear_in_output": [
+    "payable amount of 106,500"
+  ]
+}

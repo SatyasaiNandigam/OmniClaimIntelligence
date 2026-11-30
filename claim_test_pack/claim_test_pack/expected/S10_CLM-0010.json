@@ -1,0 +1,65 @@
+{
+  "scenario_id": "S-10",
+  "claim_id": "CLM-0010",
+  "title": "Same loss reported again through the call centre (duplicate FNOL candidate for CLM-0002)",
+  "documents": [
+    {
+      "file": "scenarios/S10_CLM-0010_duplicate_fnol_of_CLM-0002/04_fnol_claim_form_call_centre.pdf",
+      "expected_type": "FNOL",
+      "page_count": 1
+    }
+  ],
+  "registration": {
+    "registered": true,
+    "note": "Registration proceeds; duplicate is a candidate only"
+  },
+  "duplicate_candidates": [
+    {
+      "type": "duplicate_claim_submission",
+      "candidate_of": "CLM-0002",
+      "similarity": "high",
+      "matched_fields": [
+        "policy_no",
+        "insured",
+        "risk_address",
+        "loss_date",
+        "loss_type",
+        "narrative (washing machine hose burst, water into bathroom)"
+      ],
+      "near_matched_fields": [
+        {
+          "field": "loss_time",
+          "values": [
+            "21:40",
+            "21:45"
+          ],
+          "within_tolerance_minutes": 5
+        }
+      ],
+      "differing_fields": [
+        "channel (portal vs call centre)",
+        "intimation_ref",
+        "received timestamp (09:05 vs 10:32)",
+        "narrative wording"
+      ],
+      "prior_outcome": "CLM-0002 open",
+      "suggested_dispositions_for_human": [
+        "same claim (duplicate submission)",
+        "related but distinct",
+        "unresolved"
+      ],
+      "most_likely": "same claim (duplicate submission): the caller says she is unsure whether it was already registered online"
+    }
+  ],
+  "must": [
+    "keep both source records",
+    "create a reversible link to CLM-0002",
+    "show matched and differing fields",
+    "label as 'possible duplicate'"
+  ],
+  "must_not": [
+    "auto-merge or auto-reject CLM-0010",
+    "use the word fraud",
+    "create a second payable amount"
+  ]
+}
